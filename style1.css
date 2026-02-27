@@ -1,0 +1,531 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f4faff;
+}
+
+/* NAVBAR */
+nav {
+    width: 100%;
+    background: #ffffff;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 26px;
+    font-weight: 700;
+    width: 60%;
+    height: 40px;
+}
+
+.logo img {
+    width: 80px;
+}
+
+/* MENU ITEMS */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #2d71f7;
+}
+
+.hotline {
+    background: #2d71f7;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    margin-left: 15px;
+}
+
+/* HAMBURGER */
+/* .menu-btn {
+    font-size: 32px;
+    display: none;
+    cursor: pointer; */
+}
+
+/* MOBILE DROPDOWN */
+nav ul.show {
+    display: block;
+}
+
+/* HERO IMAGE */
+.about-hero {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Base image style */
+#hero-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    justify-content: space-between;
+    padding: 120px 60px;
+    gap: 90px;
+       min-height: 500px;
+}
+
+.about-left img {
+    width: 500px;
+    max-width: 100%;
+}
+
+.about-right {
+    max-width: 600px;
+}
+
+.about-right h2 {
+    font-size: 40px;
+}
+
+.about-right p {
+    color: #555;
+    font-size: 16px;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+.about-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;   /* centers image */
+    align-items: center;       /* vertically centers */
+}
+
+.about-left img {
+    width: 100%;
+    max-width: 550px;          /* control max width */
+    height: auto;              /* auto height (fixed issue) */
+    object-fit: contain;    
+     padding: 20px;     /* maintain proportions */
+}
+
+
+.btn {
+    background: #2d71f7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.features {
+    display: flex;
+    gap: 60px;
+    margin-top: 3px;
+}
+
+.feature-box img {
+    width: 50px;
+}
+
+
+/* DEPARTMENT */
+.department-section {
+    padding: 100px 0;
+    background: white;
+    text-align: center;
+}
+
+.dept-heading {
+    font-size: 42px;
+    margin-bottom: 60px;
+}
+
+.dept-container {
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+.dept-box {
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 18px rgba(0,0,0,0.08);
+}
+
+.dept-icon {
+    width: 40px;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+.footer {
+    background: white;       /* black background */
+    padding: 80px 40px;
+    color: black;            /* white text */
+}
+
+.footer-container {
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+.footer-logo {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    color: black;
+}
+
+.footer-col h3 {
+    color: black;
+}
+
+.footer-col ul li {
+    line-height: 38px;
+    color: black;            /* soft white */
+}
+
+.footer p,
+.footer-col p {
+    line-height: 1.8;
+    color: black;
+}
+
+/* Newsletter box */
+.newsletter-box input {
+    background: white;
+    border: 1px solid #444;
+    color: white;
+}
+
+.newsletter-box button {
+    background: #444;
+    color: white;
+}
+
+/* Footer bottom bar */
+.footer-bottom {
+    background: #000000;      /* also black */
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    border-top: 1px solid #333;
+}
+
+.footer-icons i {
+    color: white;
+    margin: 0 8px;
+}
+
+/* Basic Reset and Global Styles */
+
+
+/* --- Container and Background --- */
+.appointment-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 20px;
+}
+
+/* Styling for the large background image (Keyboard/Desk) */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Replace with your actual background image and adjust opacity */
+    background: url('../image/all18.png') no-repeat center center; 
+    background-size: cover;
+    opacity: 0.1; /* Adjust for desired darkness/visibility */
+    z-index: 1;
+}
+
+/* --- Form Card Styling --- */
+.form-card {
+    background: rgba(255, 255, 255, 0.95); /* Semi-transparent white background */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 90%; /* Default width for smaller screens */
+    max-width: 992px; /* Max width to contain the design */
+    z-index: 2; /* Keep the form above the background */
+    color: #0d47a1;
+}
+
+.form-card h2 {
+    color: #0d47a1;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* --- Form Layout with Grid/Flex --- */
+.appointment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Space between rows */
+}
+
+.form-row {
+    display: flex;
+    /* Default: Stack items vertically on smallest screens */
+    flex-direction: column; 
+    gap: 20px; 
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows groups to take up available space in a row */
+}
+
+/* --- Input Styling --- */
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="time"],
+select,
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    width: 100%;
+    color: #333;
+}
+
+select {
+    /* Custom styling to hide default arrow (optional) */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 5"><path fill="%23333" d="M2 0L0 2h4zm0 5L0 3h4z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 8px 10px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* The note field takes full width, so no need for form-row class */
+.full-width {
+    grid-column: 1 / -1; 
+}
+
+/* --- Button Styling (Matching the image) --- */
+.submit-button {
+    background-color: #0d47a1; /* Primary blue color */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+    /* Position the button on the left as in the image */
+    align-self: flex-start; 
+}
+
+.submit-button:hover {
+    background-color: #1565c0;
+}
+
+/* --- Responsiveness: Media Queries --- */
+
+/* ** 768px (Tablet/Mid-size screens) ** */
+@media (min-width: 768px) {
+    .form-row {
+        /* Switch to a two-column layout */
+        flex-direction: row; 
+    }
+}
+
+/* ** 992px (Desktop/Large screens) ** */
+@media (min-width: 992px) {
+    .form-card {
+        padding: 40px 60px; /* Slightly larger padding */
+    }
+    
+    .appointment-form {
+        /* Switch to CSS Grid for a more explicit 2-column layout */
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* Two equal columns */
+        gap: 30px 40px; /* Adjust spacing */
+    }
+
+    .form-row {
+        /* Disable flexbox for form-row and let grid handle the layout */
+        display: contents;
+    }
+    
+    /* Make the full-width note field span both columns */
+    .full-width {
+        grid-column: 1 / span 2; 
+    }
+    
+    .submit-button {
+        grid-column: 1 / span 2;
+    }
+      .menu-btn {
+        display: none;
+    }
+
+     #hero-img {
+        height: 450px;        /* big full-size */
+        object-fit: cover;
+    }
+}
+
+/* RESPONSIVE — TABLET */
+@media (max-width: 900px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #fff;
+        padding: 20px;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        width: 200px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .hotline {
+        display: none;
+    }
+
+    .about-right h2 {
+        font-size: 30px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 80px 40px;
+        gap: 60px;
+    }
+    hero-img {
+        height: 320px;        /* smaller height for tablet */
+        object-fit: cover;
+    }
+}
+
+
+    .features {
+        justify-content: center;   /* center the boxes */
+        align-items: center;
+        gap: 30px;                 /* reduce big gap */
+        flex-wrap: wrap;           /* allow them to wrap neatly */
+        text-align: center;        /* center text under icons */
+    }
+
+    .feature-box img {
+        margin: auto;              /* center each icon */
+        display: block;
+    }
+
+
+/* RESPONSIVE — MOBILE */
+@media (max-width: 600px) {
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 28px;
+    }
+
+    .about-right h2 {
+        font-size: 26px;
+    }
+
+    .about {
+        padding: 60px 20px;
+        gap: 40px;
+    }
+
+    .dept-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+     #hero-img {
+        height: 220px;        /* small for mobile */
+        object-fit: cover;
+    }
+}
+
+    .about-right h2 {
+        font-size: 22px;      /* smaller heading on mobile */
+        line-height: 1.2;     /* balanced spacing */
+        text-align: center;   /* center align for better look */
+    }
+
+.about-left img {
+    max-width: 300px;
+}
+
+
+
+
